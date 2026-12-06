@@ -1,4 +1,4 @@
-import { test, expect } from "bun:test"
+import { expect, test } from "bun:test"
 import * as jscadModeling from "@jscad/modeling"
 import { importVanilla } from "../fixtures/importVanilla.js"
 
@@ -97,6 +97,7 @@ const measureBodyOutline = (
  */
 const PACKAGES_WITHOUT_AN_OUTLINE = [
   "bga",
+  "lcc",
   "lga",
   "mlp",
   "quad",
