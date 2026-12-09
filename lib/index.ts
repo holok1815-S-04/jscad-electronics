@@ -99,7 +99,9 @@ export * from "./GullWingBody"
 
 export * from "./SOT143"
 
+export * from "./UsbA"
 export * from "./UsbCMidmount"
+export * from "./UsbMicro"
 
 export * from "./TantalumCapacitor"
 
