@@ -89,6 +89,7 @@ import { SmdPushButton } from "./SmdPushButton"
 import { SmdSlideSwitch } from "./SmdSlideSwitch"
 import { SOT563 } from "./SOT-563"
 import { BGA } from "./BGA"
+import { LCC } from "./LCC"
 import { UsbCMidmount } from "./UsbCMidmount"
 import { SOT143 } from "./SOT143"
 
@@ -667,6 +668,8 @@ export const Footprinter3d = ({ footprint }: { footprint: string }) => {
         />
       )
     }
+    case "lcc":
+      return <LCC footprint={normalizedFootprint} />
     case "bga": {
       // BGA.tsx has been in this repo, unreferenced, the whole time.
       const pitch = dim(fpJson.p, 0.8)
